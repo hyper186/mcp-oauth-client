@@ -1,0 +1,11 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/hyper186/mcp-oauth-client@main/elevenlabs-client.json",
+  "client_name": "Mudwater T3 ElevenLabs MCP",
+  "redirect_uris": [
+    "http://localhost:3334/oauth/callback",
+    "http://127.0.0.1:3334/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
